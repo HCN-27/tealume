@@ -42,7 +42,7 @@ scripts/    # развёртывание и запуск
 packages/   # debian-упаковка (tealume-config; заготовки base/desktop)
 design/     # дизайн-исходники: токены, ассеты, макеты (Figma → git)
 theme/      # сюда дизайн превращается в темы
-docs/       # документация
+dics/       # документация
 shell/      # задел под будущую оболочку (шторка, control-center)
 ```
 
