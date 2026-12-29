@@ -4,8 +4,7 @@
 Цель — полноценная замена Android: открытая и свободная, но user-friendly.
 
 **Tealume** = *teal* (сине-зелёный) + *lume* (свет) — «сине-зелёный свет».
-Имя рабочее: репозиторий на GitHub можно переименовать в любой момент
-(старые ссылки продолжат работать через редиректы).
+Имя рабочее
 
 Проект вырос из [arfonOS](https://github.com/HCN-27/arfonOS) — оболочки на
 Arch Linux ARM, которая остаётся как память и развивается параллельно.
@@ -25,7 +24,7 @@ bash scripts/tealume-start-termux.sh  # запуск рабочего стола
 (`pkg install x11-repo && pkg install termux-x11-nightly` + APK) или VNC.
 Подробности и решение проблем — [docs/INSTALL.md](docs/INSTALL.md).
 
-## Документация (на русском)
+## Документация 
 | Документ | О чём |
 |---|---|
 | [docs/OVERVIEW.md](docs/OVERVIEW.md) | Что такое Tealume и что уже сделано |
