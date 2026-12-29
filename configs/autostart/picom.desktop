@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Picom
+Comment=Tealume compositor
+# Без жёсткого пути: picom сам найдёт ~/.config/picom/picom.conf,
+# а если его нет — системный конфиг Tealume через XDG_CONFIG_DIRS.
+Exec=picom
+Terminal=false
+X-GNOME-Autostart-enabled=true
+X-LXQt-Need-Tray=false

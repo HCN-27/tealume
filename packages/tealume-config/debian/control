@@ -1,0 +1,15 @@
+Package: tealume-config
+Version: 0.1
+Architecture: all
+Section: x11
+Priority: optional
+Maintainer: HCN-27 <HCN-27@users.noreply.github.com>
+Homepage: https://github.com/HCN-27/tealume
+Depends: lxqt-panel, lxqt-session, openbox, picom, rofi
+Recommends: breeze-icon-theme, dbus-x11
+Description: Tealume configuration files (Frutiger Aero theme, LXQt, picom, rofi)
+ System-wide Tealume defaults: rofi themes (tealume-aero, tealume-drawer),
+ picom, LXQt panel and session configs, picom autostart entry.
+ Configs live in /usr/share/tealume/xdg and are activated through
+ XDG_CONFIG_DIRS by /etc/profile.d/tealume.sh. User configs in ~/.config
+ keep priority over the system defaults.
