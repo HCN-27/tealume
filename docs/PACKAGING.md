@@ -40,8 +40,7 @@ apt install ./tealume-config_0.1_all.deb
 ```
 
 ## Версионирование
-Версия берётся из поля `Version:` в `packages/tealume-config/debian/control`
-(единственный источник правды). При изменениях конфигов подними версию и
+Версия берётся из поля `Version:` в `packages/tealume-config/debian/control`. При изменениях конфигов подними версию и
 пересобери пакет.
 
 ## Почему dpkg-deb, а не debhelper/dpkg-buildpackage
