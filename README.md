@@ -29,7 +29,7 @@ bash scripts/tealume-start-termux.sh  # запуск рабочего стола
 |---|---|
 | [docs/OVERVIEW.md](docs/OVERVIEW.md) | Что такое Tealume и что уже сделано |
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Как всё устроено: слои, XDG-оверлей, запуск сессии |
-| [docs/INSTALL.md](docs/INSTALL.md) | Установка, запуск, troubleshooting |
+| [dics/INSTALL.md](docs/INSTALL.md) | Установка, запуск, troubleshooting |
 | [docs/PACKAGING.md](docs/PACKAGING.md) | Debian-пакет tealume-config: сборка и содержимое |
 | [docs/ROADMAP.md](docs/ROADMAP.md) | План развития: шторка, режимы сети, своё железо |
 | [docs/NAMING.md](docs/NAMING.md) | История выбора имени и проверки кандидатов |
