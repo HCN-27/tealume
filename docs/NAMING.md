@@ -39,15 +39,8 @@
 | Pyxora | ❌ Pyxora Labs (трейдинг, крипто-скандал), Pyxora Studio, игра |
 | Vectis | ⚠️ ОС нет, но в софте тесно: Vectis Mail, Vectis.ai, Vectis Automation; звучит сухо |
 | Navis | ❌ Navis — существующий бренд операционных систем (портовые TOS, Kaleris) |
-| Uhuru | ❌ UhuruOS (security-дистрибутив) + Uhuru Mobile (мобильная ОС) |
-| Glasswing | ❌ Project Glasswing — громкая инициатива Anthropic (с апреля 2026) |
-| Lumari | ❌ YC-стартап lumari.ai + группа |
-| Ondara | ❌ Grammy-номинированный музыкант (мононим) |
 | Aqualume | ❌ Бренд кулеров для воды (aqualume.com) |
 | Glauka | ❌ Приложение для майнд-карт (Microsoft Store) |
-
-**Избегать точно:** Aurora (российская ОС «Аврора»), Vela (Xiaomi Vela),
-Lumina (существующий DE), Zephyr (RTOS), Meridian/Mer (Sailfish).
 
 Непроверенные заготовки из конструктора: Buluma, Vellara, Nacrea, Azzulis,
 Undari, Marelume — если понадобятся, проверять по тем же критериям.
