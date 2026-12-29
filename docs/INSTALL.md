@@ -1,7 +1,7 @@
 # Установка и запуск
 
 ## Требования
-- Android-телефон (arm64). Целевое устройство проекта — Xiaomi Mi 9 Lite.
+- Android-телефон (arm64). Целевое устройство проекта — Xiaomi Mi 9 Lite (pyxis).
 - **Termux** — ставить с [F-Droid](https://f-droid.org/packages/com.termux/)
   или из GitHub-релизов, **не из Google Play** (там устаревшая версия).
 - **Termux:X11** (рекомендуется): APK из
